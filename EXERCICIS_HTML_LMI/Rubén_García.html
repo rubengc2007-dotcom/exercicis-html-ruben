@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercicis HTML - LMI</title>
+</head>
+<body>
+
+    <!-- Exercici 1 -->
+    <h1>La meua primera pàgina HTML</h1>
+    <p>Aquesta és la meua primera pàgina creada amb HTML.</p>
+
+    <!-- Exercici 2 -->
+    <h1>Títol Principal</h1>
+    <h2>Secció 1</h2>
+    <h3>Subsecció 1.1</h3>
+    <p>Contingut de la secció.</p>
+
+    <!-- Exercici 3 -->
+    <p>Aquest és el primer paràgraf.</p>
+    <p>Aquest és el segon paràgraf.<br>Aquest paràgraf conté un salt de línia.</p>
+
+    <!-- Exercici 4 -->
+    <a href="https://www.google.com">Visita Google</a><br>
+    <a href="#seccio2">Ves a la Secció 2</a>
+    <h2 id="seccio2">Secció 2</h2>
+
+    <!-- Exercici 5 -->
+    <img src="gat.jpg" alt="Una imatge d'un gat" width="150">
+
+    <!-- Exercici 6 -->
+    <p><a href="https://www.google.com" target="_blank">Obre Google en una nova pestanya</a></p>
+    <p><a href="rubengc2007@gmail.com">Envia'm un correu</a></p>
+
+    <!-- Exercici 7 -->
+    <p><strong>Aquest és un text important en negreta</strong> i <em>aquest és un text emfatitzat en cursiva</em>.</p>
+
+    <!-- Exercici 8 -->
+    <p>Fórmula química: H<sub>2</sub>O<sub>2</sub> i expressió matemàtica: 2<sup>3</sup></p>
+
+    <!-- Exercici 9 -->
+    <p>José Alfredo és un professor <mark>molt bo</mark> expliicant.</p>
+
+    <!-- Exercici 10 -->
+    <p>Caràcters especials: &lt; &gt; &amp; &quot;</p>
+
+    <!-- Exercici 11-->
+    <h1>Currículum Vitae</h1>
+    <img src="fotopersonal.jpg" alt="Foto personal: Rubén García" width="150">
+
+    <h2>Experiència</h2>
+    <ul>
+        <li>2024-2025: Instalador de sistemes de seguretat</li>
+        <li>2023-2024: Instalador en telecomunicaicons</li>
+    </ul>
+
+    <h2>Formació</h2>
+    <ol>
+        <li>Grau d'Informàtica</li>
+        <li>Curs de desenvolupament d'aplicacions</li>
+    </ol>
+
+    <h2>Habilitats</h2>
+    <ul>
+        <li>HTML, CSS, JavaScript</li>
+        <li>Linux, Git</li>
+    </ul>
+
+    <!-- Exercici 12-->
+    <h1>Horari del curs 2024-25</h1>
+    <table border="1" cellpadding="6">
+        <tr>
+            <th>Hora</th>
+            <th>Dilluns</th><th>Dimarts</th><th>Dimecres</th><th>Dijous</th><th>Divendres</th>
+        </tr>
+        <tr>
+            <td>09:00-10:00</td>
+            <td>LMI</td><td>Programació</td><td>Sistemes informàtics</td><td>Sistemes informàtics</td><td>LMI</td>
+        </tr>
+        <tr>
+            <td>10:00-11:00</td>
+            <td>Programació</td><td>Base de Dades</td><td>LMI</td><td>Programació</td><td>Base de Dades</td>
+        </tr>
+        <tr>
+            <td>11:00-11:30</td>
+            <td colspan="5">Pati</td>
+        </tr>
+        <tr>
+            <td>11:30-12:30</td>
+            <td>Base de Dades</td><td>LMI</td><td>Sistemes informàtics</td><td>Base de Dades</td><td>Programació</td>
+        </tr>
+    </table>
+
+    <!-- Exercici 13-->
+    <header>
+        <h1>Curriculum Vitae</h1>
+        <nav>
+            <ul>
+                <li><a href="#sobre">Sobre mi</a></li>
+                <li><a href="#exp">Experiència</a></li>
+                <li><a href="#form">Formació</a></li>
+                <li><a href="#hab">Habilitats</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <article>
+        <section id="sobre">
+            <h2>Sobre mi</h2>
+            <p>Sóc un estudiant del Jaume II el Just de desenvolupament d'aplicacions.</p>
+        </section>
+        <section id="exp">
+            <h2>Experiència</h2>
+            <p>Projectes bàsics de desenvolupament d'aplicacions.</p>
+        </section>
+        <section id="form">
+            <h2>Formació</h2>
+            <p>Estudis fets en el Jaume II el Just.</p>
+        </section>
+        <section id="hab">
+            <h2>Habilitats</h2>
+            <ul>
+                <li>HTML, CSS</li>
+                <li>JavaScript</li>
+            </ul>
+        </section>
+    </article>
+
+    <footer>
+        <p>Fet per Rubén García</p>
+    </footer>
+
+    <!-- Exercici 14 i 15-->
+    <style>
+        table { border-collapse: collapse; }
+        th { background-color: #ddd; }
+        .mates { background-color: #fdd; }
+        .informatica { background-color: #def; }
+        .llengua { background-color: #ffd; }
+        .fisica { background-color: #dfd; }
+
+        /* Curriculum amb CSS */
+        header, footer { background: #eee; padding: 10px; }
+        nav ul { list-style: none; padding: 0; }
+        nav a { text-decoration: none; }
+    </style>
+
+</body>
+</html>
